@@ -21,3 +21,11 @@ python3 tools/build_catalogue.py .
 
 Sources: scrollmapper/bible_databases (MIT; the texts are public domain), TehShrike/world-english-bible
 (World English Bible, public domain), the Open Hymnal Project (scores marked public domain only).
+
+## Licences other than public domain
+
+- `twiasa` (Asante Twi Contemporary Bible) and `twiaku` (Akuapem Twi Contemporary Bible): Biblica's Open
+  Contemporary Bible texts, © 1996, 2020 Biblica, Inc., under Creative Commons Attribution-ShareAlike 4.0
+  (https://creativecommons.org/licenses/by-sa/4.0/), from eBible.org. Converted to Tooji packs with
+  `tools/build_usfm.py`; only the verse text is kept. "Biblica" is Biblica's trademark and is not used in
+  these packs' names. These packs are shared under the same licence.
