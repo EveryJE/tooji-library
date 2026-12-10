@@ -1,0 +1,169 @@
+{
+ "format": "tooji-library/1",
+ "updated": "2026-12-10",
+ "bibles": [
+  {
+   "code": "ASV",
+   "name": "American Standard Version",
+   "language": "en",
+   "licence": "Public domain (1901)",
+   "file": "bibles/asv.json.gz",
+   "bytes": 1217328
+  },
+  {
+   "code": "BSB",
+   "name": "Berean Standard Bible",
+   "language": "en",
+   "licence": "Public domain (dedicated to the public domain in 2023)",
+   "file": "bibles/bsb.json.gz",
+   "bytes": 1219736
+  },
+  {
+   "code": "BBE",
+   "name": "Bible in Basic English",
+   "language": "en",
+   "licence": "Public domain (1949/1964)",
+   "file": "bibles/bbe.json.gz",
+   "bytes": 1179120
+  },
+  {
+   "code": "DARBY",
+   "name": "Darby Bible",
+   "language": "en",
+   "licence": "Public domain (1889)",
+   "file": "bibles/darby.json.gz",
+   "bytes": 1226229
+  },
+  {
+   "code": "DRC",
+   "name": "Douay-Rheims (Challoner)",
+   "language": "en",
+   "licence": "Public domain (1752; 66 books, Vulgate numbering of the Psalms)",
+   "file": "bibles/drc.json.gz",
+   "bytes": 1231311
+  },
+  {
+   "code": "GNV",
+   "name": "Geneva Bible",
+   "language": "en",
+   "licence": "Public domain (1599)",
+   "file": "bibles/gnv.json.gz",
+   "bytes": 1244754
+  },
+  {
+   "code": "KJV",
+   "name": "King James Version",
+   "language": "en",
+   "licence": "Public domain (1769 text)",
+   "file": "bibles/kjv.json.gz",
+   "bytes": 1219641
+  },
+  {
+   "code": "NHEB",
+   "name": "New Heart English Bible",
+   "language": "en",
+   "licence": "Public domain (dedicated to the public domain)",
+   "file": "bibles/nheb.json.gz",
+   "bytes": 1206271
+  },
+  {
+   "code": "WBT",
+   "name": "Webster Bible",
+   "language": "en",
+   "licence": "Public domain (1833)",
+   "file": "bibles/wbt.json.gz",
+   "bytes": 1242338
+  },
+  {
+   "code": "WEB",
+   "name": "World English Bible",
+   "language": "en",
+   "licence": "Public domain",
+   "file": "bibles/web.json.gz",
+   "bytes": 1203047
+  },
+  {
+   "code": "YLT",
+   "name": "Young's Literal Translation",
+   "language": "en",
+   "licence": "Public domain (1898)",
+   "file": "bibles/ylt.json.gz",
+   "bytes": 1211773
+  },
+  {
+   "code": "ELB1905",
+   "name": "Elberfelder 1905",
+   "language": "de",
+   "licence": "Public domain (1905)",
+   "file": "bibles/elb1905.json.gz",
+   "bytes": 1335975
+  },
+  {
+   "code": "RV1909",
+   "name": "Reina-Valera 1909",
+   "language": "es",
+   "licence": "Public domain (1909)",
+   "file": "bibles/rv1909.json.gz",
+   "bytes": 1242970
+  },
+  {
+   "code": "CRAMPON",
+   "name": "Bible Augustin Crampon",
+   "language": "fr",
+   "licence": "Public domain (1923; 66 books only)",
+   "file": "bibles/crampon.json.gz",
+   "bytes": 1352234
+  },
+  {
+   "code": "BBB",
+   "name": "Bible Bovet Bonnet",
+   "language": "fr",
+   "licence": "Public domain (1900)",
+   "file": "bibles/bbb.json.gz",
+   "bytes": 1324261
+  },
+  {
+   "code": "VULGATE",
+   "name": "Clementine Vulgate",
+   "language": "la",
+   "licence": "Public domain (1592; 66 books, Vulgate numbering of the Psalms)",
+   "file": "bibles/vulgate.json.gz",
+   "bytes": 1215939
+  },
+  {
+   "code": "SVV",
+   "name": "Statenvertaling",
+   "language": "nl",
+   "licence": "Public domain (1637 text; 66 books only)",
+   "file": "bibles/svv.json.gz",
+   "bytes": 1306189
+  },
+  {
+   "code": "SYNODAL",
+   "name": "Russian Synodal",
+   "language": "ru",
+   "licence": "Public domain (1876; 66 books, Septuagint numbering of the Psalms)",
+   "file": "bibles/synodal.json.gz",
+   "bytes": 1467912
+  },
+  {
+   "code": "CUV",
+   "name": "Chinese Union Version (Traditional)",
+   "language": "zh",
+   "licence": "Public domain (1919)",
+   "file": "bibles/cuv.json.gz",
+   "bytes": 1147827
+  }
+ ],
+ "hymnals": [
+  {
+   "code": "PDH",
+   "name": "Public Domain Hymns",
+   "language": "en",
+   "licence": "Public domain (texts from the Open Hymnal Project)",
+   "file": "hymnals/pdh.json",
+   "bytes": 380116,
+   "hymns": 270
+  }
+ ]
+}
