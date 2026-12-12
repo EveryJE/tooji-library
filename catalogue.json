@@ -1,6 +1,6 @@
 {
  "format": "tooji-library/1",
- "updated": "2026-12-10",
+ "updated": "2026-12-12",
  "bibles": [
   {
    "code": "ASV",
@@ -172,6 +172,15 @@
   }
  ],
  "hymnals": [
+  {
+   "code": "MHB",
+   "name": "Methodist Hymn-Book (1884)",
+   "language": "en",
+   "licence": "Public domain (1884)",
+   "file": "hymnals/mhb.json",
+   "bytes": 1000700,
+   "hymns": 936
+  },
   {
    "code": "PDH",
    "name": "Public Domain Hymns",

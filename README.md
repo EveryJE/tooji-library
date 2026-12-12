@@ -22,6 +22,11 @@ python3 tools/build_catalogue.py .
 Sources: scrollmapper/bible_databases (MIT; the texts are public domain), TehShrike/world-english-bible
 (World English Bible, public domain), the Open Hymnal Project (scores marked public domain only).
 
+`hymnals/mhb.json` (MHB, Methodist Hymn-Book, Toronto 1884, 936 hymns; public domain) was read from a scan
+of the printed book: two OCR passes and the scan's own text layer vote word by word, every hymn number is
+checked against the book's index of first lines, and the decorated first letters were read by eye. Some
+reading mistakes remain; corrections go into this file so every church gets them.
+
 ## Licences other than public domain
 
 - `twiasa` (Asante Twi Contemporary Bible) and `twiaku` (Akuapem Twi Contemporary Bible): Biblica's Open
