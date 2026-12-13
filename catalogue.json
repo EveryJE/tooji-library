@@ -1,6 +1,6 @@
 {
  "format": "tooji-library/1",
- "updated": "2026-12-12",
+ "updated": "2026-12-13",
  "bibles": [
   {
    "code": "ASV",
@@ -180,15 +180,6 @@
    "file": "hymnals/mhb.json",
    "bytes": 1000700,
    "hymns": 936
-  },
-  {
-   "code": "PDH",
-   "name": "Public Domain Hymns",
-   "language": "en",
-   "licence": "Public domain (texts from the Open Hymnal Project)",
-   "file": "hymnals/pdh.json",
-   "bytes": 380116,
-   "hymns": 270
   }
  ]
 }

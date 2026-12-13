@@ -1,6 +1,7 @@
 # Tooji library
 
-Bibles and hymnals the Tooji Sanctuary app can download. Everything published here is public domain.
+Bibles and hymnals the Tooji Sanctuary app can download. Everything published here is public domain, under an
+open licence, or shared by its writers with written permission (see the last two sections).
 
 - `catalogue.json` lists every pack; the app reads it from
   `https://raw.githubusercontent.com/EveryJE/tooji-library/main/catalogue.json`.
@@ -15,12 +16,14 @@ added here. Churches import their own copies in the app.
 
 ```
 python3 tools/build_bibles.py <scrollmapper bible_databases>/formats/json <TehShrike world-english-bible>/json bibles bibles.json
-python3 tools/build_hymnal.py <openhymnal>/Complete hymnals/pdh.json
 python3 tools/build_catalogue.py .
 ```
 
 Sources: scrollmapper/bible_databases (MIT; the texts are public domain), TehShrike/world-english-bible
-(World English Bible, public domain), the Open Hymnal Project (scores marked public domain only).
+(World English Bible, public domain).
+
+Public Domain Hymns (PDH, from the Open Hymnal Project) was offered until December 2026. It mostly repeated
+hymns already in COC and the Methodist book, so it was taken out; churches that installed it keep it.
 
 `hymnals/mhb.json` (MHB, Methodist Hymn-Book, Toronto 1884, 936 hymns; public domain) was read from a scan
 of the printed book: two OCR passes and the scan's own text layer vote word by word, every hymn number is
@@ -34,3 +37,19 @@ reading mistakes remain; corrections go into this file so every church gets them
   (https://creativecommons.org/licenses/by-sa/4.0/), from eBible.org. Converted to Tooji packs with
   `tools/build_usfm.py`; only the verse text is kept. "Biblica" is Biblica's trademark and is not used in
   these packs' names. These packs are shared under the same licence.
+
+## Songs shared with the writers' permission
+
+Gospel songs and choruses written in our time belong to their writers, even when everyone sings them and
+the words are online. A song goes into a pack here only when its writer (or whoever holds its rights) has
+said yes in writing to Tooji sharing its words with churches.
+
+- Keep the signed permission privately with Ciblin, never in this repository (it has names and contacts).
+  The pack records only that permission is on file.
+- Each hymn in such a pack carries `author` (the writer's name as they want it shown) and `permission`
+  (for example `"Shared with permission of the writer, 2026"`). The app shows the author with the song.
+- The pack's `licence` says `"Shared with the writers' permission"`. A writer who withdraws permission is
+  taken out in the next update.
+- Songs called "traditional" still need a source that shows they are free to share: many are published
+  with a named arranger or under a church licence.
+
