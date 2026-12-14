@@ -37,6 +37,21 @@ reading mistakes remain; corrections go into this file so every church gets them
   (https://creativecommons.org/licenses/by-sa/4.0/), from eBible.org. Converted to Tooji packs with
   `tools/build_usfm.py`; only the verse text is kept. "Biblica" is Biblica's trademark and is not used in
   these packs' names. These packs are shared under the same licence.
+- `ewe` (Ewe Contemporary Scriptures): Biblica's Open Ewe Contemporary Scriptures, © 1988, 2006, 2020
+  Biblica, Inc., under Creative Commons Attribution-ShareAlike 4.0
+  (https://creativecommons.org/licenses/by-sa/4.0/), from eBible.org through the BibleNLP eBible corpus
+  (https://github.com/BibleNLP/ebible, one verse per line), converted with `tools/build_corpus.py`; only the
+  verse text is kept, the deuterocanon is left out, and "Biblica" is not used in the pack's name. Shared
+  under the same licence.
+
+## Languages of Ghana not here yet
+
+Fante, Ga, Dangme, Dagbani and Nzema Bibles are published by the Bible Society of Ghana and are not under
+an open licence, so they are not shared here; churches import their own copies in the app. They can be
+added only with the Bible Society's written permission. Checked in December 2026: eBible.org and the
+BibleNLP corpus hold open texts for Asante Twi, Akuapem Twi and Ewe only; Biblica's open Nzema text is
+the Gospels and Psalms alone. Wycliffe's New Testaments in northern languages (Konkomba, Chumburung and
+others) are shared for non-commercial use without changes, or not at all, and are not added.
 
 ## Songs shared with the writers' permission
 

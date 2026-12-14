@@ -1,6 +1,6 @@
 {
  "format": "tooji-library/1",
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "bibles": [
   {
    "code": "ASV",
@@ -113,6 +113,14 @@
    "licence": "Public domain (1905)",
    "file": "bibles/elb1905.json.gz",
    "bytes": 1335975
+  },
+  {
+   "code": "EWE",
+   "name": "Ewe Contemporary Scriptures",
+   "language": "ee",
+   "licence": "CC BY-SA 4.0. Copyright 1988, 2006, 2020 Biblica, Inc. Text from the Open Ewe Contemporary Scriptures via eBible.org",
+   "file": "bibles/ewe.json.gz",
+   "bytes": 1255123
   },
   {
    "code": "RV1909",
