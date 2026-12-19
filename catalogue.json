@@ -181,6 +181,15 @@
  ],
  "hymnals": [
   {
+   "code": "COC",
+   "name": "Church of Christ Hymns (English)",
+   "language": "en",
+   "licence": "Church of Christ hymnal (CoC Hymns 2011), for the church's own use",
+   "file": "hymnals/coc.json",
+   "bytes": 131687,
+   "hymns": 154
+  },
+  {
    "code": "MHB",
    "name": "Methodist Hymn-Book (1884)",
    "language": "en",
@@ -188,6 +197,15 @@
    "file": "hymnals/mhb.json",
    "bytes": 1000700,
    "hymns": 936
+  },
+  {
+   "code": "TWI",
+   "name": "Church of Christ Hymns (Twi)",
+   "language": "ak",
+   "licence": "Church of Christ hymnal (CoC Hymns 2011), for the church's own use",
+   "file": "hymnals/twi.json",
+   "bytes": 149601,
+   "hymns": 195
   }
  ]
 }
