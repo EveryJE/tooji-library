@@ -12,8 +12,8 @@ def main(root, include_all):
                                   "file": f"bibles/{f}", "bytes": os.path.getsize(os.path.join(root, "bibles", f))})
     for f in sorted(os.listdir(os.path.join(root, "hymnals"))):
         d = json.load(open(os.path.join(root, "hymnals", f), encoding="utf-8"))
-        public = d["licence"].lower().startswith("public domain")
-        if not public and not include_all:
+        shareable = d["licence"].lower().startswith("public domain") or d.get("share")
+        if not shareable and not include_all:
             continue
         entries["hymnals"].append({"code": d["code"], "name": d["name"], "language": d["language"], "licence": d["licence"],
                                    "file": f"hymnals/{f}", "bytes": os.path.getsize(os.path.join(root, "hymnals", f)),
